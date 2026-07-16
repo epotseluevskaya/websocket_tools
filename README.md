@@ -109,3 +109,10 @@ One Socket.IO message per line:
  
 Capture these from Burp.
  
+# Ruby on Rails Action Cable Tools
+
+### cable_probe.py
+Connects to a Rails Action Cable endpoint without authentication and enumerates common channel names by sending subscribe commands. Reports which channels accepted, rejected, or ignored the subscription, with per-channel timeouts to skip non-existent channels automatically.
+
+### cable_listen.py
+Subscribes to a list of confirmed channels (read from a file) over an unauthenticated WebSocket connection and logs all sent and received frames, producing copy-pasteable terminal output as evidence. Then listens for incoming messages on all channels.
